@@ -780,16 +780,22 @@ Audio and Music players, Trackers, Digital Audio Workstation software.
 
 ### Programming Languages
 
+- [Dart](https://dart.dev/) - A client-optimized language for fast apps on any platform. ![Open Source][oss]
 - [Elixir](https://elixir-lang.org/) - A dynamic, functional language. ![Open Source][oss]
 - [Go](https://golang.org/) - An open source programming language from Google. ![Free][free]
 - [Janet Language](https://janet-lang.org/) - A functional and imperative programming language. ![Open Source][oss]
+- [Java](https://www.java.com/) - A class-based, object-oriented language designed for portability. ![Free][free]
+- [Javascript](https://nodejs.org/) - A lightweight, interpreted language for web and server applications. ![Open Source][oss]
 - [Kotlin](http://kotlinlang.org/) - Concise, simple and very easy to read (and write). ![Open Source][oss]
 - [newLISP](http://www.newlisp.org/) - Lisp-like, general-purpose scripting language. ![Open Source][oss]
 - [Python](https://www.python.org/) - Work quickly and integrate systems more effectively. ![Open Source][oss]
+- [PHP](https://www.php.net/) - A popular general-purpose scripting language for web development. ![Open Source][oss]
 - [Ruby](https://www.ruby-lang.org/en/) - A dynamic, open source programming language. ![Open Source][oss]
 - [Rust](https://www.rust-lang.org/) - A language empowering everyone. ![Open Source][oss]
 - [Scratch](https://scratch.mit.edu/download) - Create your own interactive stories, games, and animations. ![Open Source][oss]
 - [Swift](https://swift.org/) - A general-purpose programming language. ![Free][free]
+- [Typescript](https://www.typescriptlang.org/) - A strongly typed superset of JavaScript. ![Open Source][oss]
+- [Zig](https://ziglang.org/) - A general-purpose language for performance, safety, and cross-compilation. ![Open Source][oss]
 
 ### Programming Utilities
 
